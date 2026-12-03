@@ -27,11 +27,27 @@
 
         <nav class="flex items-center gap-2 sm:gap-3">
           <%# 認証機能（#10〜#11）実装後に実際のパスへ差し替え予定 %>
-          <%= link_to "新規登録", "#", class: "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-pink-500 bg-pink-50 hover:bg-pink-100 border border-pink-200 transition" %>
+          <%= link_to "新規登録", new_user_registration_path, class: "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-pink-500 bg-pink-50 hover:bg-pink-100 border border-pink-200 transition" %>
           <%= link_to "ログイン", "#", class: "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-pink-400 hover:bg-pink-500 shadow-xs transition" %>
         </nav>
       </div>
     </header>
+
+    <%# フラッシュメッセージ %>
+    <% if notice.present? || alert.present? %>
+      <div class="w-full max-w-4xl mx-auto px-4 pt-4 space-y-2">
+        <% if notice.present? %>
+          <div class="rounded-2xl bg-pink-50/95 border border-pink-200 px-4 py-3 text-sm text-pink-700 shadow-2xs">
+            <%= notice %>
+          </div>
+        <% end %>
+        <% if alert.present? %>
+          <div class="rounded-2xl bg-rose-50/95 border border-rose-200 px-4 py-3 text-sm text-rose-700 shadow-2xs">
+            <%= alert %>
+          </div>
+        <% end %>
+      </div>
+    <% end %>
 
     <%# 各ページのメインコンテンツ %>
     <main class="flex-1 flex items-center justify-center px-4 py-10">
