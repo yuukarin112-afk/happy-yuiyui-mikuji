@@ -16,5 +16,8 @@
     <p>🍀 <span class="font-semibold text-pink-600">はっぴーおまじない：</span>小さな幸せを見つけるヒント</p>
   </div>
 
-  <%= link_to "今日のおみくじを引く", "#", class: "inline-block w-full rounded-full bg-pink-400 hover:bg-pink-500 text-white font-semibold py-3.5 px-6 shadow-sm hover:shadow transition" %>
-</div>
+<% if user_signed_in? %>
+  <%= button_to "今日のおみくじを引く", fortune_draw_path, method: :post, class: "inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-bold text-white bg-pink-400 hover:bg-pink-500 shadow-sm transition cursor-pointer" %>
+<% else %>
+  <%= link_to "今日のおみくじを引く", new_user_session_path, class: "inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-bold text-white bg-pink-400 hover:bg-pink-500 shadow-sm transition" %>
+<% end %>

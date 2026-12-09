@@ -1,0 +1,29 @@
+<div class="w-full max-w-md mx-auto bg-white/90 rounded-3xl shadow-sm border border-pink-100 p-6 sm:p-8 space-y-6">
+  <div class="text-center space-y-1">
+    <p class="text-xs font-semibold tracking-widest text-pink-400">TODAY'S RESULT</p>
+    <h2 class="text-xl sm:text-2xl font-bold text-pink-500">今日のおみくじ結果</h2>
+    <p class="text-xs text-slate-500"><%= @fortune_draw.drawn_on %> の結果です💖</p>
+  </div>
+
+  <div class="space-y-4">
+    <div class="rounded-2xl bg-pink-50/80 border border-pink-100 p-4 space-y-1">
+      <p class="text-xs font-semibold text-pink-500">✨ 今日の運勢</p>
+      <p class="text-lg font-bold text-slate-700"><%= @fortune_draw.fortune.name %></p>
+    </div>
+
+    <div class="rounded-2xl bg-pink-50/80 border border-pink-100 p-4 space-y-1">
+      <p class="text-xs font-semibold text-pink-500">🎵 小倉唯さんのおすすめ楽曲</p>
+      <p class="text-sm font-bold text-slate-700"><%= @fortune_draw.song.title %></p>
+      <%= link_to "YouTube Musicで聴く", @fortune_draw.song.youtube_music_url, target: "_blank", rel: "noopener noreferrer", class: "inline-block text-xs font-semibold text-pink-500 hover:underline pt-1" %>
+    </div>
+
+    <div class="rounded-2xl bg-pink-50/80 border border-pink-100 p-4 space-y-1">
+      <p class="text-xs font-semibold text-pink-500">🍀 はっぴーおまじない</p>
+      <p class="text-sm text-slate-700 leading-relaxed"><%= @fortune_draw.charm.body %></p>
+    </div>
+  </div>
+
+  <div class="text-center pt-2">
+    <%= link_to "トップページへ戻る", root_path, class: "text-xs font-semibold text-pink-500 hover:underline" %>
+  </div>
+</div>
