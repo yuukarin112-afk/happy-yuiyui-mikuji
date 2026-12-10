@@ -22,4 +22,18 @@ RSpec.describe FortuneDraw, type: :model do
       expect(next_day_draw).to be_valid
     end
   end
+
+  describe ".current_draw_date" do
+    it "日本時間 6:59 時点では前日の日付を返すこと" do
+      travel_to Time.zone.parse("2026-12-11 06:59:59 +09:00") do
+        expect(described_class.current_draw_date).to eq(Date.new(2026, 12, 10))
+      end
+    end
+
+    it "日本時間 7:00 時点では当日の日付を返すこと" do
+      travel_to Time.zone.parse("2026-12-11 07:00:00 +09:00") do
+        expect(described_class.current_draw_date).to eq(Date.new(2026, 12, 11))
+      end
+    end
+  end
 end
