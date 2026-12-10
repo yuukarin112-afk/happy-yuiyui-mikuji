@@ -78,6 +78,18 @@ jobs:
           ruby-version: '3.4.13'
           bundler-cache: true
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+          cache: 'yarn'
+
+      - name: Install JS dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Build assets
+        run: bin/rails assets:precompile
+
       - name: Prepare database
         env:
           RAILS_ENV: test
