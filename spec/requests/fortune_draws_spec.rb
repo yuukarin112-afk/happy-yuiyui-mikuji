@@ -17,5 +17,16 @@ RSpec.describe "FortuneDraws", type: :request do
       expect { post fortune_draw_path }.to change(FortuneDraw, :count).by(1)
       expect { post fortune_draw_path }.not_to change(FortuneDraw, :count)
     end
+
+    it "日本時間 6:59 の再抽選では増えず、7:00 以降になると新たに抽選できること" do
+      travel_to Time.zone.parse("2026-12-11 06:59:59 +09:00") do
+        expect { post fortune_draw_path }.to change(FortuneDraw, :count).by(1)
+        expect { post fortune_draw_path }.not_to change(FortuneDraw, :count)
+      end
+
+      travel_to Time.zone.parse("2026-12-11 07:00:00 +09:00") do
+        expect { post fortune_draw_path }.to change(FortuneDraw, :count).by(1)
+      end
+    end
   end
 end
