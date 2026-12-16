@@ -12,7 +12,7 @@ ja:
     errors:
       messages:
         blank: "を入力してください"
-        taken: "はすでに使用されています"
+        taken: "の登録を完了できませんでした。入力内容をご確認ください"
         too_short: "は%{count}文字以上で入力してください"
         invalid: "は不正な値です"
         confirmation: "と%{attribute}の入力が一致しません"
