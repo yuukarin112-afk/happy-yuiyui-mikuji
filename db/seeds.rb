@@ -13,7 +13,7 @@ songs = [
   { title: "Empty//Princess.", youtube_music_url: "https://music.youtube.com/watch?v=eVpFGyckOJU&si=-JXLbXTuYa4Y5BoB&drli=1" },
   { title: "君色のキセキ", youtube_music_url: "https://music.youtube.com/watch?v=5L2w287KVoM&si=b_iD3HlFvQ96JiPu&drli=1" },
   { title: "Lovely Happily Shiny Days", youtube_music_url: "https://music.youtube.com/watch?v=zVQyu_3HlK8&si=qFlcV1a_Cdgi5Mnq&drli=1" },
-  { title: "One & Only", youtube_music_url: "https://music.youtube.com/watch?v=zVQyu_3HlK8&si=qFlcV1a_Cdgi5Mnq&drli=1" },
+  { title: "One & Only", youtube_music_url: "https://music.youtube.com/watch?v=X6rTjtzz6IY&si=-v3h-J_Htg1oDeiY&drli=1" },
   { title: "センチメンタルメッセージ", youtube_music_url: "https://music.youtube.com/watch?v=ZloBOfVy3Uk&si=ITWYk7t11aIVsOCA&drli=1" },
   { title: "Love∞Vision", youtube_music_url: "https://music.youtube.com/watch?v=KWPWg6eGdGk&si=Lx-eLhiN7oHucjHU&drli=1" },
   { title: "わくわくシャンプー＆リンス", youtube_music_url: "https://music.youtube.com/watch?v=3PrsKSuEK2A&si=-LEl_sbaKLgwAehT&drli=1" }
